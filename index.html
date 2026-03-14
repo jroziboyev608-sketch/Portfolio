@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">Portfolio</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">Roziboyev Javohir</h1>
+      <h2 class="hero-title typed" id="typed"></h2>
+      <p class="hero-desc">A passionate developer crafting beautiful and functional web experiences.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Hire Me</a>
+      </div>
+      <div class="hero-socials">
+        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="https://t.me/Joxa_r09" target="_blank" rel="noopener noreferrer"><i class="fab fa-telegram"></i></a>
+        <a href="https://www.instagram.com/_roz1boyev_0?utm_source=qr&igsh=MWFhdnQ5bDU2dXFsMA==" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <div class="avatar-circle">
+        <i class="fas fa-user-tie"></i>
+      </div>
+    </div>
+    <div class="scroll-down">
+      <a href="#about"><i class="fas fa-chevron-down"></i></a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container">
+      <h2 class="section-title">About <span>Me</span></h2>
+      <div class="about-grid">
+        <div class="about-img">
+          <div class="about-avatar">
+            <i class="fas fa-user-tie"></i>
+          </div>
+        </div>
+        <div class="about-text">
+          <h3>Who am I?</h3>
+          <p>I'm a Front-End Developer with a passion for creating clean, modern, and user-friendly websites. I enjoy turning ideas into real-life products with seamless user experience.</p>
+          <p>I have experience in HTML, CSS, JavaScript, and modern frameworks. I'm always learning new technologies and improving my skills.</p>
+          <div class="about-info">
+            <div class="info-item"><span>Name:</span> John Doe</div>
+            <div class="info-item"><span>Age:</span> 22</div>
+            <div class="info-item"><span>Location:</span> Tashkent, Uzbekistan</div>
+            <div class="info-item"><span>Email:</span> jroziboyev608-sketch@email.com</div>
+            <div class="info-item"><span>Freelance:</span> Available</div>
+          </div>
+          <a href="#" class="btn btn-primary" title="CV coming soon — not yet available" style="opacity:0.6;pointer-events:none;cursor:not-allowed;">Download CV <i class="fas fa-download"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <h2 class="section-title">My <span>Skills</span></h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <i class="fab fa-html5"></i>
+          <h4>HTML5</h4>
+          <div class="skill-bar"><div class="skill-fill" data-width="95%"></div></div>
+          <span>95%</span>
+        </div>
+        <div class="skill-card">
+          <i class="fab fa-css3-alt"></i>
+          <h4>CSS3</h4>
+          <div class="skill-bar"><div class="skill-fill" data-width="90%"></div></div>
+          <span>90%</span>
+        </div>
+        <div class="skill-card">
+          <i class="fab fa-js-square"></i>
+          <h4>JavaScript</h4>
+          <div class="skill-bar"><div class="skill-fill" data-width="80%"></div></div>
+          <span>80%</span>
+        </div>
+        <div class="skill-card">
+          <i class="fab fa-react"></i>
+          <h4>React</h4>
+          <div class="skill-bar"><div class="skill-fill" data-width="70%"></div></div>
+          <span>70%</span>
+        </div>
+        <div class="skill-card">
+          <i class="fab fa-python"></i>
+          <h4>Python</h4>
+          <div class="skill-bar"><div class="skill-fill" data-width="65%"></div></div>
+          <span>65%</span>
+        </div>
+        <div class="skill-card">
+          <i class="fab fa-git-alt"></i>
+          <h4>Git</h4>
+          <div class="skill-bar"><div class="skill-fill" data-width="75%"></div></div>
+          <span>75%</span>
+        </div>
+        <div class="skill-card">
+          <i class="fas fa-mobile-alt"></i>
+          <h4>Responsive Design</h4>
+          <div class="skill-bar"><div class="skill-fill" data-width="88%"></div></div>
+          <span>88%</span>
+        </div>
+        <div class="skill-card">
+          <i class="fab fa-figma"></i>
+          <h4>Figma</h4>
+          <div class="skill-bar"><div class="skill-fill" data-width="60%"></div></div>
+          <span>60%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <h2 class="section-title">My <span>Projects</span></h2>
+      <div class="filter-btns">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="app">App</button>
+        <button class="filter-btn" data-filter="design">Design</button>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card" data-category="web">
+          <div class="project-img web-bg">
+            <i class="fas fa-globe"></i>
+          </div>
+          <div class="project-info">
+            <h3>E-Commerce Website</h3>
+            <p>A fully responsive e-commerce site with cart and checkout functionality.</p>
+            <div class="project-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="#"><i class="fas fa-eye"></i> Live</a>
+              <a href="https://github.com/jroziboyev608-sketch/uwdikb"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+        <div class="project-card" data-category="app">
+          <div class="project-img app-bg">
+            <i class="fas fa-tasks"></i>
+          </div>
+          <div class="project-info">
+            <h3>Task Manager App</h3>
+            <p>A productivity app to manage tasks with drag-and-drop support.</p>
+            <div class="project-tags">
+              <span>React</span><span>CSS</span><span>LocalStorage</span>
+            </div>
+            <div class="project-links">
+              <a href="#"><i class="fas fa-eye"></i> Live</a>
+              <a href="#"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+        <div class="project-card" data-category="design">
+          <div class="project-img design-bg">
+            <i class="fas fa-palette"></i>
+          </div>
+          <div class="project-info">
+            <h3>UI/UX Dashboard</h3>
+            <p>A modern admin dashboard design with dark/light mode.</p>
+            <div class="project-tags">
+              <span>Figma</span><span>HTML</span><span>CSS</span>
+            </div>
+            <div class="project-links">
+              <a href="#"><i class="fas fa-eye"></i> Live</a>
+              <a href="https://github.com/jroziboyev608-sketch/uwdikb"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+        <div class="project-card" data-category="web">
+          <div class="project-img web-bg2">
+            <i class="fas fa-blog"></i>
+          </div>
+          <div class="project-info">
+            <h3>Blog Platform</h3>
+            <p>A blog platform with categories, search, and comments.</p>
+            <div class="project-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="#"><i class="fas fa-eye"></i> Live</a>
+              <a href="https://github.com/jroziboyev608-sketch/uwdikb"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+        <div class="project-card" data-category="app">
+          <div class="project-img app-bg2">
+            <i class="fas fa-cloud-sun"></i>
+          </div>
+          <div class="project-info">
+            <h3>Weather App</h3>
+            <p>Real-time weather app using OpenWeather API.</p>
+            <div class="project-tags">
+              <span>JavaScript</span><span>API</span><span>CSS</span>
+            </div>
+            <div class="project-links">
+              <a href="#"><i class="fas fa-eye"></i> Live</a>
+              <a href="https://github.com/jroziboyev608-sketch/uwdikb"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+        <div class="project-card" data-category="design">
+          <div class="project-img design-bg2">
+            <i class="fas fa-mobile-alt"></i>
+          </div>
+          <div class="project-info">
+            <h3>Mobile App UI</h3>
+            <p>Clean and modern mobile app UI design for a fitness tracker.</p>
+            <div class="project-tags">
+              <span>Figma</span><span>UI/UX</span>
+            </div>
+            <div class="project-links">
+              <a href="#"><i class="fas fa-eye"></i> Live</a>
+              <a href="https://github.com/jroziboyev608-sketch/uwdikb"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <h3 class="counter" data-target="50">0</h3>
+          <p>Projects Completed</p>
+        </div>
+        <div class="stat-item">
+          <h3 class="counter" data-target="30">0</h3>
+          <p>Happy Clients</p>
+        </div>
+        <div class="stat-item">
+          <h3 class="counter" data-target="3">0</h3>
+          <p>Years Experience</p>
+        </div>
+        <div class="stat-item">
+          <h3 class="counter" data-target="10">0</h3>
+          <p>Technologies</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <h2 class="section-title">Contact <span>Me</span></h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Get In Touch</h3>
+          <p>Feel free to reach out for collaborations, freelance work, or just a friendly chat!</p>
+          <div class="contact-items">
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div><h4>Location</h4><p>Tashkent, Uzbekistan</p></div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <div><h4>Email</h4><p>joxa_09@email.com</p></div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone"></i>
+              <div><h4>Phone</h4><p>+998 88 009 82 03</p></div>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="https://t.me/Joxa_r09" target="_blank" rel="noopener noreferrer"><i class="fab fa-telegram"></i></a>
+            <a href="https://www.instagram.com/_roz1boyev_0?utm_source=qr&igsh=MWFhdnQ5bDU2dXFsMA==" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <input type="text" placeholder="Your Name" required/>
+            <input type="email" placeholder="Your Email" required/>
+          </div>
+          <input type="text" placeholder="Subject" required/>
+          <textarea placeholder="Your Message" rows="6" required></textarea>
+          <button type="submit" class="btn btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
+          <p style="font-size:0.78rem;color:var(--gray);margin-top:10px;text-align:center;">⚠️ Demo only — messages are not sent to a real backend.</p>
+          <div class="form-success" id="formSuccess">✅ Message sent successfully!</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 <span>John Doe</span>. All rights reserved.</p>
+      <a href="#home" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
